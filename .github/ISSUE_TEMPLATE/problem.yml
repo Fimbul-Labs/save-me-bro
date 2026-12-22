@@ -1,0 +1,42 @@
+name: Problem
+description: Something is unclear, confusing or does not work, with no risk to users.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the problem could lead someone to lose access, data or money, stop here and report it privately as described in SECURITY.md.
+
+        This issue is public. Do not include real passwords, codes, account names, email addresses, phone numbers or screenshots of your own accounts.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you asked and what the skill answered, in your own words or with invented details.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where you used it
+      description: For example the Claude mobile app or Claude Code, and which model if you know.
+  - type: input
+    id: version
+    attributes:
+      label: Skill version
+      description: For example 0.1.0.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you submit
+      options:
+        - label: This report contains no personal information or secrets.
+          required: true
+        - label: This is not something that could harm users. If it were, I would report it privately.
+          required: true

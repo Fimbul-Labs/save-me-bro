@@ -1,0 +1,24 @@
+# Private notes, research and development decisions. Never published.
+.dev/
+
+# Personal Claude Code settings and instructions.
+.claude/
+CLAUDE.local.md
+
+# Tool caches.
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Local environment and secrets.
+.env
+.env.*
+.venv/
+
+# Editor and system files.
+.vscode/
+.idea/
+.DS_Store
+*.swp

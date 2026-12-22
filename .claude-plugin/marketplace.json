@@ -1,0 +1,21 @@
+{
+  "name": "save-me-bro",
+  "description": "Save me bro (beta): a preventive, defensive cybersecurity guide for private individuals.",
+  "owner": {
+    "name": "Fimbul-Labs"
+  },
+  "plugins": [
+    {
+      "name": "save-me-bro",
+      "source": "./skills/save-me-bro",
+      "displayName": "Save me bro (beta)",
+      "version": "0.1.0",
+      "description": "Beta. A preventive, defensive cybersecurity guide for private individuals. Helps them protect their own accounts, devices, home network, data and money from everyday cyberattacks and scams, one step at a time.",
+      "author": {
+        "name": "Fimbul-Labs"
+      },
+      "license": "MIT",
+      "keywords": ["security", "privacy", "scams", "passwords", "personal", "beta"]
+    }
+  ]
+}

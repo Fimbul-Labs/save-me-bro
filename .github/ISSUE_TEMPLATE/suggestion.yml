@@ -1,0 +1,35 @@
+name: Suggestion
+description: Propose a new topic, a change of wording or another improvement.
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please open a suggestion before writing a pull request, so the direction can be agreed first.
+
+        This issue is public. Do not include personal information.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you suggest
+    validations:
+      required: true
+  - type: textarea
+    id: who-benefits
+    attributes:
+      label: Who it helps and how
+      description: The skill is for private people with no technical background. How would this make them safer?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Which of the sources named in CONTRIBUTING.md supports this, and where in it? Suggestions without a source can still be discussed but cannot be merged.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: I have read the "What it is not" list in README.md, and this suggestion is not on it.
+          required: true

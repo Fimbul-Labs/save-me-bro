@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Wrong or harmful advice, or a way to make the skill break its rules
+    url: https://github.com/Fimbul-Labs/save-me-bro/security/advisories/new
+    about: Report this privately, not as a public issue. See SECURITY.md.
