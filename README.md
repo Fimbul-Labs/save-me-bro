@@ -157,16 +157,35 @@ IDE's terminal.
 Download the release, then copy the folder `skills/save-me-bro` to
 `~/.claude/skills/save-me-bro`. Start it with `/save-me-bro`.
 
-### Claude on the web and the desktop app (not tried yet)
+### Claude on the web and the desktop app (zip upload tried on the web)
 
 Turn on "Code execution and file creation" under Settings, Capabilities.
-Then either:
 
-- **Add the marketplace.** Open Plugins, choose Add, then Add marketplace, and
-  enter `Fimbul-Labs/save-me-bro`. Install Save me bro from it.
-- **Upload a zip.** Download the release, make a zip of the folder
-  `skills/save-me-bro` so that the zip contains the folder `save-me-bro/` with
-  `SKILL.md` inside, and upload it where your Claude app lets you add a skill.
+**Upload the zip (tried).**
+
+1. On the project's Releases page on GitHub, open the release and download
+   `save-me-bro-0.1.0.zip` under Assets.
+2. In Claude, open Plugins in the main menu, choose Add, then Upload plugin,
+   and select the file.
+3. Start a new chat.
+
+GitHub's own "Download ZIP" and "Source code (zip)" files do not work here:
+Claude rejects them because the skill sits too deep inside them. Use the file
+under Assets.
+
+The SHA-256 checksum of the published file is given in the release notes, so
+you can check that your download is the same file. If you would rather not
+trust a ready-made file, build your own from the tagged release:
+
+```bash
+git archive --format=zip -o save-me-bro-0.1.0.zip v0.1.0:skills save-me-bro
+```
+
+A file you build has the same contents but a different checksum, because the
+zip format stores the time it was made.
+
+**Add the marketplace (not tried yet).** Open Plugins, choose Add, then Add
+marketplace, and enter `Fimbul-Labs/save-me-bro`. Install Save me bro from it.
 
 Menu names in the Claude apps change from time to time.
 
