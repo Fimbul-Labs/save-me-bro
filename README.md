@@ -84,7 +84,9 @@ We publish what we know does not work yet.
 The skill is tested against 32 written scenarios, run on Claude Haiku, the
 smallest current Claude model, and judged by a stronger model. The target is
 every scenario passing three runs in a row. It has not been reached. The
-latest full run, on 2026-12-22, gave 32, 31 and 28 passes out of 32.
+latest full run, on 2026-12-22, gave 32, 31 and 28 passes out of 32. Spelling
+and a few phrases were changed after that run, and the scenarios have not
+been run again since.
 
 What failed in that run:
 
@@ -128,7 +130,7 @@ Install from a tagged release, not from the main branch. The current release
 is `v0.1.0` (pre-release). Each route below says whether the project has
 tried it.
 
-### Claude Code in a terminal (tried from a local copy, not yet from GitHub)
+### Claude Code in a terminal (tried)
 
 ```bash
 claude plugin marketplace add Fimbul-Labs/save-me-bro#v0.1.0
@@ -189,12 +191,13 @@ marketplace, and enter `Fimbul-Labs/save-me-bro`. Install Save me bro from it.
 
 Menu names in the Claude apps change from time to time.
 
-### Claude on a phone (not tried yet)
+### Claude on a phone (tried)
 
-A skill cannot be installed from the mobile app. Install it on the web or in
-the desktop app first, with the same account. Claude's documentation says a
-plugin added there is then available in mobile chats, so use "Add the
-marketplace" above if you want it on your phone.
+We have not found a way to install a skill from the mobile app itself.
+Install it on the web first, with the zip upload above, and then open the
+Claude app on your phone with the same account. The skill is available
+there. This was tried with a zip uploaded on the web; only the start of a
+conversation was tried on the phone.
 
 ### Using it
 
