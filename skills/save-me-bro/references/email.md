@@ -38,7 +38,7 @@ One instruction per message. Ask what they see before the next one.
    should be removed. Criminals use these to read mail and hide warnings.
 5. **Signed-in devices.** Look for a list of devices or sessions signed in to
    the account ("devices", "recent activity", "where you're signed in"). Sign
-   out any device the user does not recognise. If they think someone else is
+   out any device the user does not recognize. If they think someone else is
    already in the account, that is an incident: SKILL.md rule 10.
 6. **Security alerts.** If the service sends a security alert, check it by
    opening the app or typing the address yourself, not through a link in the

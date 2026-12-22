@@ -26,7 +26,7 @@ Ask a few at a time; each needs only a yes or no.
    last time? Give them a unique password and two-step login. (`passwords.md`,
    `mfa.md`)
 5. **Signed-in devices.** Check the email account's list of signed-in devices
-   and remove any not recognised.
+   and remove any not recognized.
 6. **Router.** Is its software current? (`home-network.md`)
 7. **What strangers can find.** Search your name again and repeat data broker
    removal requests where your details came back (`exposure.md`).

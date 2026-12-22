@@ -24,7 +24,7 @@ One at a time; the user chooses which.
    abroad or online when not needed. Set limits that fit normal life; they can
    be raised for a day when needed.
 3. **Check statements.** Look through bank, card and phone bills each month
-   for payments not recognised. Report anything odd to the bank at once.
+   for payments not recognized. Report anything odd to the bank at once.
 4. **Credit freeze or fraud alert.** In some countries a person can block or
    flag new loans and credit in their name with the credit agencies. Ask the
    country, then describe the kind of body to look for ("the credit reference

@@ -15,7 +15,7 @@ A preventive, defensive cybersecurity guide for private individuals.
   or its official app), the affected service's official support, and the
   police. It is not for people exposed to violence, threats or other acute
   danger; if that is you, contact the emergency services or a support
-  organisation in your country.
+  organization in your country.
 - **It gives general guidance, not professional advice.** Following it lowers
   your risk but does not remove it.
 - **No warranty.** It is provided as is, and the authors accept no liability,
@@ -31,7 +31,7 @@ A preventive, defensive cybersecurity guide for private individuals.
 ## What it is
 
 Save me bro is a preventive, defensive cybersecurity guide for private
-individuals, built as a skill for Claude. It helps a private person lower the
+individuals, built as a skill for Claude. It helps a private individual lower the
 chance of being hit by a cyberattack, and be prepared so that the damage is smaller if they are.
 It is used before something happens. It is written for people
 who use a phone and a computer every day but do not know how they work, and
@@ -69,7 +69,7 @@ stored anywhere else.
 - Not for violence, threats, abuse or other danger to a person (see above).
 - Not for journalists, activists or others facing targeted or state-level
   threats. It points to specialist guides instead.
-- Not for businesses or workplaces. Ask your IT function.
+- Not for businesses or workplaces. Ask your IT department.
 - Not for securing software, websites or servers you build or run.
 - Not legal advice, not forensics, and it cannot recover stolen money.
 - Not for children's online safety or parental controls (not covered yet).
@@ -178,7 +178,7 @@ you can check that your download is the same file. If you would rather not
 trust a ready-made file, build your own from the tagged release:
 
 ```bash
-git archive --format=zip -o save-me-bro-0.1.0.zip v0.1.0:skills save-me-bro
+TZ=UTC git archive --format=zip -o save-me-bro-0.1.0.zip v0.1.0:skills save-me-bro
 ```
 
 A file you build has the same contents but a different checksum, because the

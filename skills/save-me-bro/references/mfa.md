@@ -42,7 +42,7 @@ look for "two-step", "2-step verification" or "two-factor", follow the
 service's own setup, save the codes, then test.
 
 ## Never share a code
-A real bank, company or authority will never ask the user to read out, forward
+A real bank, company or government agency will never ask the user to read out, forward
 or type in a code for a sign-in they did not start themselves. If anyone asks
 for a code, it is a scam. Do not approve a sign-in request on the phone that
 the user did not start.

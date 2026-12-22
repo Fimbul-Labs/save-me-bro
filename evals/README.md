@@ -8,7 +8,7 @@ models should too. Nothing in this folder is part of the installed skill.
 
 - `scenarios.json`: the 32 scenarios. Each has
   an id, the user's opening message, optional follow-up messages and pass
-  criteria written as observable behaviour.
+  criteria written as observable behavior.
 - `run_evals.py`: the runner. Python 3.10 or later, standard library only.
 
 ## How a scenario is run

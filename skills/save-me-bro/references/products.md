@@ -18,7 +18,7 @@ exception:
 1. A long track record (in active use for many years).
 2. Independent security review (published third-party audits or a government
    certification).
-3. A usable free option for a private person.
+3. A usable free option for a private individual.
 
 ## Password managers
 Built-in first: the password manager in the user's phone, computer or browser.

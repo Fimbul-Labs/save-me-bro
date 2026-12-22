@@ -1,13 +1,13 @@
 # Exposure: what a malicious actor can find out about you
 Last reviewed: 2026-12-22   Sources: EFF SSD How to: Manage Your Digital Footprint (reviewed May 2025); NCSC Data breaches: guidance for individuals and families; NCSC Social Media: how to use it safely; ENISA Cyber Hygiene (limit personal information sharing); CISA Project Upskill Module 6
-Source notes: the sentence that many countries give a legal right to ask for deletion is this project's own wording; none of the five sources states it, so the skill keeps it general and leaves the user to check their own country (SPEC section 9). Flagged to the maintainer.
+Source notes: the sentence that many countries give a legal right to ask for deletion is this project's own wording; none of the five sources states it, so the skill keeps it general and leaves the user to check their own country. Flagged to the maintainer.
 
 Call this module "What a malicious actor can find out about you" when talking
 to the user.
 
 ## Why it matters
 Scammers and stalkers use what they can find about a person: address, phone
-number, family names, birthday, leaked passwords, holiday plans. With it they
+number, family names, birthday, leaked passwords, vacation plans. With it they
 guess passwords, sound convincing on the phone, or pretend to be the person.
 Less information out there makes the user a harder target.
 
@@ -55,7 +55,7 @@ their details or about data brokers, give all of step 3 in your first reply.
 5. **Old accounts.** List old accounts (old social media, forums, shops). Close
    those not used, after saving anything wanted (`pruning.md`, rule 9).
 6. **Think before posting.** Avoid posting photos of identity documents,
-   cards, boarding passes or tickets, and travel plans while away. Post holiday
+   cards, boarding passes or tickets, and travel plans while away. Post vacation
    photos after coming home.
 
 ## Check it worked

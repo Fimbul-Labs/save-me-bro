@@ -18,7 +18,7 @@ body:
     id: who-benefits
     attributes:
       label: Who it helps and how
-      description: The skill is for private people with no technical background. How would this make them safer?
+      description: The skill is for private individuals with no technical background. How would this make them safer?
     validations:
       required: true
   - type: textarea

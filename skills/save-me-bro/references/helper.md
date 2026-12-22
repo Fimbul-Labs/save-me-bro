@@ -1,9 +1,9 @@
 # Helper
-Last reviewed: 2026-12-22   Sources: ENISA Cyber Hygiene ("Share knowledge with family, friends"); NCSC Phishing scams: Spot scams (contact the organisation directly); NCSC Top tips for staying secure online: Protect your accounts (v2.0, 2026)
+Last reviewed: 2026-12-22   Sources: ENISA Cyber Hygiene ("Share knowledge with family, friends"); NCSC Phishing scams: Spot scams (contact the organization directly); NCSC Top tips for staying secure online: Protect your accounts (v2.0, 2026)
 Source notes: the helper approach (consent, presence, the person keeps control, a "call me first" rule) is this project's own design choice; the five sources read do not describe how to help another person. Flagged to the maintainer.
 
 ## Why it matters
-Many people get help from a son, daughter, friend or neighbour. Good help
+Many people get help from a son, daughter, friend or neighbor. Good help
 leaves the person safer and still in charge of their own life. Help that takes
 over leaves them dependent, and can lock them out when the helper is not there.
 
