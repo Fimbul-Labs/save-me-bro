@@ -2,9 +2,9 @@
 
 A preventive, defensive cybersecurity guide for private individuals.
 
-[![A 40-second animated overview of Save me bro: one leaked password opening account after account, then the guide's small steps, its three ways to start, its ten areas and its action plan.](media/save-me-bro-explainer.gif)](media/save-me-bro-explainer.mp4)
+https://github.com/user-attachments/assets/6e380a12-cd4d-47a5-85b7-b8d2588a9f2a
 
-*Click the picture to watch the film with sound (40 seconds). The narration is a synthetic voice.*
+*A 40-second film with sound: one leaked password opens account after account, then the guide's small steps, its three ways to start, its ten areas and its action plan. The narration is a synthetic voice.*
 
 **Please read this first.**
 
